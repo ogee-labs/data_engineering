@@ -5,14 +5,16 @@ This repository contains Bash scripts that download public datasets, validate th
 ## Project structure
 
 ```text
-01-bash-cron-csv/
-├── fetch_fx_history.sh    # Downloads and appends FX history
-├── fetch_owid_count.sh    # Downloads OWID data and logs its row count
-├── fx_history.csv         # Generated FX history
-├── fx_row_counts.log      # Generated FX row-count log
-├── row_count.log          # Generated OWID row-count log
-├── .gitignore             # Excludes generated CSV/log and local files
-├── instructions.txt       # Original task instructions
+data_engineering/
+├── 01-bash-cron-csv/
+│   ├── fetch_fx_history.sh    # Downloads and appends FX history
+│   ├── fetch_owid_count.sh    # Downloads OWID data and logs its row count
+│   ├── fx_history.csv         # Generated FX history
+│   ├── fx_row_counts.log      # Generated FX row-count log
+│   ├── row_count.log          # Generated OWID row-count log
+│   ├── .gitignore             # Excludes generated CSV/log and local files
+│   ├── instructions.txt       # Original task instructions
+│   └── README.md
 └── README.md
 ```
 
