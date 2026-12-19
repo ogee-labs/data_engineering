@@ -1,0 +1,11 @@
+# Generated data and logs
+*.csv
+*.log
+data/
+*.txt
+
+# Local environment files
+.env
+
+#Temporary files
+*.tmp
